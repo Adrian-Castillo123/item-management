@@ -1,0 +1,9 @@
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\bin\Debug\week12-winforms-AdrianCASTILLO1.exe.config
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\bin\Debug\week12-winforms-AdrianCASTILLO1.exe
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\bin\Debug\week12-winforms-AdrianCASTILLO1.pdb
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\obj\Debug\week12-winforms-AdrianCASTILLO1.csprojResolveAssemblyReference.cache
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\obj\Debug\week12_winforms_AdrianCASTILLO1.Form1.resources
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\obj\Debug\week12_winforms_AdrianCASTILLO1.Properties.Resources.resources
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\obj\Debug\week12-winforms-AdrianCASTILLO1.csproj.GenerateResource.Cache
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\obj\Debug\week12-winforms-AdrianCASTILLO1.exe
+c:\users\statio113\documents\visual studio 2012\Projects\week12-winforms-AdrianCASTILLO1\week12-winforms-AdrianCASTILLO1\obj\Debug\week12-winforms-AdrianCASTILLO1.pdb
